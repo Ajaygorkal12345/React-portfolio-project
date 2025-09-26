@@ -1,0 +1,88 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  scroll-behavior: smooth;
+}
+
+nav.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px  50px 0px 50px;
+  background: #222;
+  color: #fff;
+}
+
+nav.navbar ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+nav.navbar a {
+  color: #fff;
+  text-decoration: none;
+}
+
+section {
+  padding: 100px 50px;
+  text-align: center;
+}
+
+.hero {
+  background: #f4f4f4;
+}
+
+.projects .project-list {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.project-item {
+  border: 1px solid #ddd;
+  padding: 20px;
+  width: 250px;
+}
+
+.skills ul {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  list-style: none;
+  padding: 0;
+}
+
+.contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 400px;
+  margin: 0 auto;
+}
+.con-form-input {
+  padding: 10px;
+  border: 1px solid #3120203a;
+  border-radius: 5px;
+}
+button {
+  padding: 10px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+footer {
+  text-align: center;
+  background: #222;
+  color: #fff;
+  padding: 20px 0;
+}
+
+.social{
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  list-style: none;
+  padding: 0;
+}
